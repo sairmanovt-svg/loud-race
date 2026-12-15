@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LOUD RACE — Игрок</title><link rel="stylesheet" href="/style.css"></head>
+<body class="playerbody"><main class="phone">
+<div class="brand">LOUD<span>RACE</span></div>
+<div id="joinBox" class="panel"><div class="eyebrow">ПОДКЛЮЧЕНИЕ К ГОНКЕ</div><h1>Выбери героя</h1>
+<div class="avatars" id="avatars"></div><label>Твоё имя</label><input id="name" maxlength="18" placeholder="Например, Алекс">
+<button id="joinBtn">ВОЙТИ В ИГРУ</button><p class="muted">Разреши доступ к микрофону, когда начнётся гонка.</p></div>
+<div id="gameBox" class="panel hidden"><div class="eyebrow">ТВОЙ ГЕРОЙ</div><div class="bigavatar" id="myAvatar">🐸</div><h1 id="hello">Готов?</h1>
+<div class="meter"><div id="meterFill"></div></div><div class="meterlabels"><span>ТИШЕ</span><span>ГРОМЧЕ!</span></div>
+<div id="phoneStatus" class="phoneStatus">Ожидаем старт ведущего…</div>
+<button id="micBtn" disabled>ВКЛЮЧИТЬ МИКРОФОН</button><p class="muted">Кричи громко и непрерывно. Не подноси телефон вплотную ко рту.</p></div>
+</main>
+<script src="/socket.io/socket.io.js"></script><script src="/player.js"></script></body></html>

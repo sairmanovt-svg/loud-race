@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LOUD RACE — Пульт ведущего</title><link rel="stylesheet" href="/style.css"></head>
+<body class="adminbody"><main class="admin">
+<header class="top"><div class="brand">LOUD<span>RACE</span></div><a href="/">На экран арены</a></header>
+<h1>ПУЛЬТ <em>ВЕДУЩЕГО</em></h1><div class="admin-grid">
+<section class="panel qrpanel"><h2>ПОДКЛЮЧЕНИЕ ИГРОКОВ</h2><div id="qrcode"></div><p id="joinUrl">Подготовка ссылки…</p><b class="count"><span id="adminCount">0</span> / 100 игроков</b><p class="muted">Покажи QR-код на LED-экране. Игроки сканируют его камерой телефона.</p></section>
+<section class="panel controls"><h2>УПРАВЛЕНИЕ РАУНДОМ</h2><div id="adminState" class="state">ОЖИДАНИЕ ИГРОКОВ</div><button id="startBtn">🚀 НАЧАТЬ ГОНКУ</button><button id="resetBtn" class="secondary">↻ СБРОСИТЬ / НОВЫЙ РАУНД</button><label>Ключ ведущего</label><input id="key" type="password" placeholder="ADMIN_KEY"><p class="muted">По умолчанию ключ: change-this-admin-key. Обязательно поменяй его перед мероприятием.</p></section>
+</div><section class="panel roster"><h2>СПИСОК УЧАСТНИКОВ</h2><div id="roster">Пока никто не подключился.</div></section></main>
+<script src="/socket.io/socket.io.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script><script src="/admin.js"></script></body></html>

@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LOUD RACE — Арена</title><link rel="stylesheet" href="/style.css"></head>
+<body class="arena">
+<header class="top"><div class="brand">LOUD<span>RACE</span></div><div class="live"><i></i> LIVE ARENA</div><a class="adminlink" href="/admin.html">Панель ведущего</a></header>
+<main>
+<section class="hero"><div><div class="eyebrow">ГОЛОСОВАЯ ГОНКА • ДО 100 ИГРОКОВ</div><h1>КТО ГРОМЧЕ —<br><em>ТОТ БЫСТРЕЕ!</em></h1><p>Кричи в телефон и приведи своего героя к финишу первым.</p></div>
+<div class="stats"><div><b id="count">0</b><small>ИГРОКОВ</small></div><div><b id="timer">00:00</b><small>ВРЕМЯ ГОНКИ</small></div></div></section>
+<section class="track-wrap"><div class="track-head"><span>СТАРТ</span><span>ФИНИШ 🏁</span></div><canvas id="track" width="1600" height="650"></canvas><div id="winner" class="winner hidden"></div></section>
+<section class="bottom"><div class="hint"><b>📣 ГОТОВЬТЕСЬ КРИЧАТЬ!</b><span id="status">Ожидаем участников. Сканируйте QR-код на экране ведущего.</span></div><div class="leader"><small>ЛИДЕРЫ ГОНКИ</small><ol id="leaders"><li>Пока никого нет</li></ol></div></section>
+</main>
+<script src="/socket.io/socket.io.js"></script><script src="/arena.js"></script></body></html>

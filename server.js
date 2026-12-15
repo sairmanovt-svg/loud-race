@@ -92,10 +92,14 @@ setInterval(() => {
       p.finished = true;
       if (!winner) {
         winner = { id:p.id, name:p.name, avatar:p.avatar };
-        state = "finished";
+       
       }
     }
-  }
+  }f (
+  players.size > 0 &&
+  [...players.values()].every(p => p.finished)
+) {
+  state = "finished";
   broadcast();
 }, 50);
 
